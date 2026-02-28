@@ -1,46 +1,10 @@
 # R/00_setup.R
 # Purpose: global setup for the cranberry CFR mycobiome analysis repo
 
-# -----------------------------
-# 1) Install missing packages
-# -----------------------------
-
-cran_pkgs <- c(
-  "here", "dplyr", "tidyr", "tibble", "stringr", "readr",
-  "ggplot2", "patchwork", "pheatmap", "gridExtra", "scales",
-  "lme4", "lmerTest", "DHARMa", "Hmisc", "vegan"
-)
-
-bioc_pkgs <- c(
-  "phyloseq", "microbiome", "ANCOMBC"
-)
-
-installed <- rownames(installed.packages())
-
-# Install CRAN packages
-for (pkg in cran_pkgs) {
-  if (!pkg %in% installed) {
-    install.packages(pkg, dependencies = TRUE)
-  }
-}
-
-# Install BiocManager if needed
-if (!"BiocManager" %in% installed) {
-  install.packages("BiocManager")
-}
-
-# Install Bioconductor packages
-for (pkg in bioc_pkgs) {
-  if (!pkg %in% installed) {
-    BiocManager::install(pkg, ask = FALSE, update = FALSE)
-  }
-}
-
-# -----------------------------
-# 2) Load libraries
-# -----------------------------
 suppressPackageStartupMessages({
+  library(here)
   
+  # project root
   library(here)
   
   # microbiome
@@ -74,9 +38,7 @@ suppressPackageStartupMessages({
 
 set.seed(42)
 
-# -----------------------------
-# 3) Paths
-# -----------------------------
+# ---- Paths----
 paths <- list(
   data = list(
     asv_2023  = here("data", "processed", "ASV_2023.csv"),
@@ -94,17 +56,11 @@ paths <- list(
   )
 )
 
-# -----------------------------
-# 4) Create output folders
-# -----------------------------
+# Create output folders if needed
 dir.create(paths$out$figures, recursive = TRUE, showWarnings = FALSE)
 dir.create(paths$out$tables,  recursive = TRUE, showWarnings = FALSE)
 dir.create(paths$out$logs,    recursive = TRUE, showWarnings = FALSE)
 
-# -----------------------------
-# 5) Record session info
-# -----------------------------
-writeLines(
-  capture.output(sessionInfo()),
-  con = file.path(paths$out$logs, "sessionInfo.txt")
-)
+# Session info
+writeLines(capture.output(sessionInfo()),
+           con = file.path(paths$out$logs, "sessionInfo.txt"))
