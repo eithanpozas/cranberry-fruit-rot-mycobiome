@@ -223,21 +223,9 @@ plot_heatmap_with_sig(
   res_asym$R, res_asym$padj,
   title = "Asymptomatic (rho; * FDR \u2264 0.05)",
   breaks_vec = bk,
-  file = here::here("outputs","figures","Asymptomatic_pairwise_assoc.pdf")
-)
-plot_heatmap_with_sig(
-  res_asym$R, res_asym$padj,
-  title = "Asymptomatic (rho; * FDR \u2264 0.05)",
-  breaks_vec = bk,
   file = here::here("outputs","figures","Asymptomatic_pairwise_assoc.png")
 )
 
-plot_heatmap_with_sig(
-  res_rot$R, res_rot$padj,
-  title = "Rotten (rho; * FDR \u2264 0.05)",
-  breaks_vec = bk,
-  file = here::here("outputs","figures","Rotten_pairwise_assoc.pdf")
-)
 plot_heatmap_with_sig(
   res_rot$R, res_rot$padj,
   title = "Rotten (rho; * FDR \u2264 0.05)",
