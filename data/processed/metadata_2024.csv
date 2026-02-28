@@ -1,0 +1,337 @@
+﻿SampleID,Treatment,Cultivar,Field,Plot,Year
+f1,flower,Mullica Queen,MQB1,1,2024
+f2,flower,Mullica Queen,MQB1,1,2024
+f3,flower,Mullica Queen,MQB1,1,2024
+f4,flower,Mullica Queen,MQB1,2,2024
+f5,flower,Mullica Queen,MQB1,2,2024
+f6,flower,Mullica Queen,MQB1,2,2024
+f7,flower,Mullica Queen,MQB1,3,2024
+f8,flower,Mullica Queen,MQB1,3,2024
+f9,flower,Mullica Queen,MQB1,3,2024
+f10,flower,Mullica Queen,MQB2,1,2024
+f11,flower,Mullica Queen,MQB2,1,2024
+f12,flower,Mullica Queen,MQB2,1,2024
+f13,flower,Mullica Queen,MQB2,2,2024
+f14,flower,Mullica Queen,MQB2,2,2024
+f15,flower,Mullica Queen,MQB2,2,2024
+f16,flower,Mullica Queen,MQB2,3,2024
+f17,flower,Mullica Queen,MQB2,3,2024
+f18,flower,Mullica Queen,MQB2,3,2024
+f19,flower,Mullica Queen,MQB3,1,2024
+f20,flower,Mullica Queen,MQB3,1,2024
+f21,flower,Mullica Queen,MQB3,1,2024
+f22,flower,Mullica Queen,MQB3,2,2024
+f23,flower,Mullica Queen,MQB3,2,2024
+f24,flower,Mullica Queen,MQB3,2,2024
+f25,flower,Mullica Queen,MQB3,3,2024
+f26,flower,Mullica Queen,MQB3,3,2024
+f27,flower,Mullica Queen,MQB3,3,2024
+f28,flower,High Rot,HR,1,2024
+f29,flower,High Rot,HR,1,2024
+f30,flower,High Rot,HR,1,2024
+f31,flower,High Rot,HR,2,2024
+f32,flower,High Rot,HR,2,2024
+f33,flower,High Rot,HR,2,2024
+f34,flower,High Rot,HR,3,2024
+f35,flower,High Rot,HR,3,2024
+f36,flower,High Rot,HR,3,2024
+f37,flower,Organic,Org,1,2024
+f38,flower,Organic,Org,1,2024
+f39,flower,Organic,Org,1,2024
+f40,flower,Organic,Org,2,2024
+f41,flower,Organic,Org,2,2024
+f42,flower,Organic,Org,2,2024
+f43,flower,Organic,Org,3,2024
+f44,flower,Organic,Org,3,2024
+f45,flower,Organic,Org,3,2024
+f46,flower,Stevens,STB1,1,2024
+f47,flower,Stevens,STB1,1,2024
+f48,flower,Stevens,STB1,1,2024
+f49,flower,Stevens,STB1,2,2024
+f50,flower,Stevens,STB1,2,2024
+f51,flower,Stevens,STB1,2,2024
+f52,flower,Stevens,STB1,3,2024
+f53,flower,Stevens,STB1,3,2024
+f54,flower,Stevens,STB1,3,2024
+f55,flower,Stevens,STB2,1,2024
+f56,flower,Stevens,STB2,1,2024
+f57,flower,Stevens,STB2,1,2024
+f58,flower,Stevens,STB2,2,2024
+f59,flower,Stevens,STB2,2,2024
+f60,flower,Stevens,STB2,2,2024
+f61,flower,Stevens,STB2,3,2024
+f62,flower,Stevens,STB2,3,2024
+f63,flower,Stevens,STB2,3,2024
+f64,flower,Stevens,STB3,1,2024
+f65,flower,Stevens,STB3,1,2024
+f66,flower,Stevens,STB3,1,2024
+f67,flower,Stevens,STB3,2,2024
+f68,flower,Stevens,STB3,2,2024
+f69,flower,Stevens,STB3,2,2024
+f70,flower,Stevens,STB3,3,2024
+f71,flower,Stevens,STB3,3,2024
+f72,flower,Stevens,STB3,3,2024
+p1,fruit set,Stevens,STB1,1,2024
+p2,fruit set,Stevens,STB1,1,2024
+p3,fruit set,Stevens,STB1,1,2024
+p4,fruit set,Stevens,STB1,2,2024
+p5,fruit set,Stevens,STB1,2,2024
+p6,fruit set,Stevens,STB1,2,2024
+p7,fruit set,Stevens,STB1,3,2024
+p8,fruit set,Stevens,STB1,3,2024
+p9,fruit set,Stevens,STB1,3,2024
+p10,fruit set,Stevens,STB2,1,2024
+p11,fruit set,Stevens,STB2,1,2024
+p12,fruit set,Stevens,STB2,1,2024
+p13,fruit set,Stevens,STB2,2,2024
+p14,fruit set,Stevens,STB2,2,2024
+p15,fruit set,Stevens,STB2,2,2024
+p16,fruit set,Stevens,STB2,3,2024
+p17,fruit set,Stevens,STB2,3,2024
+p18,fruit set,Stevens,STB2,3,2024
+p19,fruit set,Stevens,STB3,1,2024
+p20,fruit set,Stevens,STB3,1,2024
+p21,fruit set,Stevens,STB3,1,2024
+p22,fruit set,Stevens,STB3,2,2024
+p23,fruit set,Stevens,STB3,2,2024
+p24,fruit set,Stevens,STB3,2,2024
+p25,fruit set,Stevens,STB3,3,2024
+p26,fruit set,Stevens,STB3,3,2024
+p27,fruit set,Stevens,STB3,3,2024
+p28,fruit set,High Rot,HR,1,2024
+p29,fruit set,High Rot,HR,1,2024
+p30,fruit set,High Rot,HR,1,2024
+p31,fruit set,High Rot,HR,2,2024
+p32,fruit set,High Rot,HR,2,2024
+p33,fruit set,High Rot,HR,2,2024
+p34,fruit set,High Rot,HR,3,2024
+p35,fruit set,High Rot,HR,3,2024
+p36,fruit set,High Rot,HR,3,2024
+p37,fruit set,Organic,Org,1,2024
+p38,fruit set,Organic,Org,1,2024
+p39,fruit set,Organic,Org,1,2024
+p40,fruit set,Organic,Org,2,2024
+p41,fruit set,Organic,Org,2,2024
+p42,fruit set,Organic,Org,2,2024
+p43,fruit set,Organic,Org,3,2024
+p44,fruit set,Organic,Org,3,2024
+p45,fruit set,Organic,Org,3,2024
+p46,fruit set,Mullica Queen,MQB1,1,2024
+p47,fruit set,Mullica Queen,MQB1,1,2024
+p48,fruit set,Mullica Queen,MQB1,1,2024
+p49,fruit set,Mullica Queen,MQB1,2,2024
+p50,fruit set,Mullica Queen,MQB1,2,2024
+p51,fruit set,Mullica Queen,MQB1,2,2024
+p52,fruit set,Mullica Queen,MQB1,3,2024
+p53,fruit set,Mullica Queen,MQB1,3,2024
+p54,fruit set,Mullica Queen,MQB1,3,2024
+p55,fruit set,Mullica Queen,MQB2,1,2024
+p56,fruit set,Mullica Queen,MQB2,1,2024
+p57,fruit set,Mullica Queen,MQB2,1,2024
+p58,fruit set,Mullica Queen,MQB2,2,2024
+p59,fruit set,Mullica Queen,MQB2,2,2024
+p60,fruit set,Mullica Queen,MQB2,2,2024
+p61,fruit set,Mullica Queen,MQB2,3,2024
+p62,fruit set,Mullica Queen,MQB2,3,2024
+p63,fruit set,Mullica Queen,MQB2,3,2024
+p64,fruit set,Mullica Queen,MQB3,1,2024
+p65,fruit set,Mullica Queen,MQB3,1,2024
+p66,fruit set,Mullica Queen,MQB3,1,2024
+p67,fruit set,Mullica Queen,MQB3,2,2024
+p68,fruit set,Mullica Queen,MQB3,2,2024
+p69,fruit set,Mullica Queen,MQB3,2,2024
+p70,fruit set,Mullica Queen,MQB3,3,2024
+p71,fruit set,Mullica Queen,MQB3,3,2024
+p72,fruit set,Mullica Queen,MQB3,3,2024
+b1,ripening,Mullica Queen,MQB1,1,2024
+b2,ripening,Mullica Queen,MQB1,1,2024
+b3,ripening,Mullica Queen,MQB1,1,2024
+b4,ripening,Mullica Queen,MQB1,2,2024
+b5,ripening,Mullica Queen,MQB1,2,2024
+b6,ripening,Mullica Queen,MQB1,2,2024
+b7,ripening,Mullica Queen,MQB1,3,2024
+b8,ripening,Mullica Queen,MQB1,3,2024
+b9,ripening,Mullica Queen,MQB1,3,2024
+b10,ripening,Mullica Queen,MQB2,1,2024
+b11,ripening,Mullica Queen,MQB2,1,2024
+b12,ripening,Mullica Queen,MQB2,1,2024
+b13,ripening,Mullica Queen,MQB2,2,2024
+b14,ripening,Mullica Queen,MQB2,2,2024
+b15,ripening,Mullica Queen,MQB2,2,2024
+b16,ripening,Mullica Queen,MQB2,3,2024
+b17,ripening,Mullica Queen,MQB2,3,2024
+b18,ripening,Mullica Queen,MQB2,3,2024
+b19,ripening,Mullica Queen,MQB3,1,2024
+b20,ripening,Mullica Queen,MQB3,1,2024
+b21,ripening,Mullica Queen,MQB3,1,2024
+b22,ripening,Mullica Queen,MQB3,2,2024
+b23,ripening,Mullica Queen,MQB3,2,2024
+b24,ripening,Mullica Queen,MQB3,2,2024
+b25,ripening,Mullica Queen,MQB3,3,2024
+b26,ripening,Mullica Queen,MQB3,3,2024
+b27,ripening,Mullica Queen,MQB3,3,2024
+b28,ripening,High Rot,HR,1,2024
+b29,ripening,High Rot,HR,1,2024
+b30,ripening,High Rot,HR,1,2024
+b31,ripening,High Rot,HR,2,2024
+b32,ripening,High Rot,HR,2,2024
+b33,ripening,High Rot,HR,2,2024
+b34,ripening,High Rot,HR,3,2024
+b35,ripening,High Rot,HR,3,2024
+b36,ripening,High Rot,HR,3,2024
+b37,ripening,Organic,Org,1,2024
+b38,ripening,Organic,Org,1,2024
+b39,ripening,Organic,Org,1,2024
+b40,ripening,Organic,Org,2,2024
+b41,ripening,Organic,Org,2,2024
+b42,ripening,Organic,Org,2,2024
+b43,ripening,Organic,Org,3,2024
+b44,ripening,Organic,Org,3,2024
+b45,ripening,Organic,Org,3,2024
+b46,ripening,Stevens,STB1,1,2024
+b47,ripening,Stevens,STB1,1,2024
+b48,ripening,Stevens,STB1,1,2024
+b49,ripening,Stevens,STB1,2,2024
+b50,ripening,Stevens,STB1,2,2024
+b51,ripening,Stevens,STB1,2,2024
+b52,ripening,Stevens,STB1,3,2024
+b53,ripening,Stevens,STB1,3,2024
+b54,ripening,Stevens,STB1,3,2024
+b55,ripening,Stevens,STB2,1,2024
+b56,ripening,Stevens,STB2,1,2024
+b57,ripening,Stevens,STB2,1,2024
+b58,ripening,Stevens,STB2,2,2024
+b59,ripening,Stevens,STB2,2,2024
+b60,ripening,Stevens,STB2,2,2024
+b61,ripening,Stevens,STB2,3,2024
+b62,ripening,Stevens,STB2,3,2024
+b63,ripening,Stevens,STB2,3,2024
+b64,ripening,Stevens,STB3,1,2024
+b65,ripening,Stevens,STB3,1,2024
+b66,ripening,Stevens,STB3,1,2024
+b67,ripening,Stevens,STB3,2,2024
+b68,ripening,Stevens,STB3,2,2024
+b69,ripening,Stevens,STB3,2,2024
+b70,ripening,Stevens,STB3,3,2024
+b71,ripening,Stevens,STB3,3,2024
+b72,ripening,Stevens,STB3,3,2024
+h1,asymptomatic,Mullica Queen,MQB1,1,2024
+h2,asymptomatic,Mullica Queen,MQB1,1,2024
+h3,asymptomatic,Mullica Queen,MQB1,1,2024
+h4,asymptomatic,Mullica Queen,MQB1,2,2024
+h5,asymptomatic,Mullica Queen,MQB1,2,2024
+h6,asymptomatic,Mullica Queen,MQB1,2,2024
+h7,asymptomatic,Mullica Queen,MQB1,3,2024
+h8,asymptomatic,Mullica Queen,MQB1,3,2024
+h9,asymptomatic,Mullica Queen,MQB1,3,2024
+h10,asymptomatic,Mullica Queen,MQB2,1,2024
+h11,asymptomatic,Mullica Queen,MQB2,1,2024
+h12,asymptomatic,Mullica Queen,MQB2,1,2024
+h13,asymptomatic,Mullica Queen,MQB2,2,2024
+h14,asymptomatic,Mullica Queen,MQB2,2,2024
+h15,asymptomatic,Mullica Queen,MQB2,2,2024
+h16,asymptomatic,Mullica Queen,MQB2,3,2024
+h17,asymptomatic,Mullica Queen,MQB2,3,2024
+h18,asymptomatic,Mullica Queen,MQB2,3,2024
+h19,asymptomatic,Mullica Queen,MQB3,1,2024
+h20,asymptomatic,Mullica Queen,MQB3,1,2024
+h21,asymptomatic,Mullica Queen,MQB3,1,2024
+h22,asymptomatic,Mullica Queen,MQB3,2,2024
+h23,asymptomatic,Mullica Queen,MQB3,2,2024
+h24,asymptomatic,Mullica Queen,MQB3,2,2024
+h25,asymptomatic,Mullica Queen,MQB3,3,2024
+h26,asymptomatic,Mullica Queen,MQB3,3,2024
+h27,asymptomatic,Mullica Queen,MQB3,3,2024
+h28,asymptomatic,Organic,Org,1,2024
+h29,asymptomatic,Organic,Org,1,2024
+h30,asymptomatic,Organic,Org,1,2024
+h31,asymptomatic,Organic,Org,2,2024
+h32,asymptomatic,Organic,Org,2,2024
+h33,asymptomatic,Organic,Org,2,2024
+h34,asymptomatic,Organic,Org,3,2024
+h35,asymptomatic,Organic,Org,3,2024
+h36,asymptomatic,Organic,Org,3,2024
+h37,asymptomatic,High Rot,HR,1,2024
+h38,asymptomatic,High Rot,HR,1,2024
+h39,asymptomatic,High Rot,HR,1,2024
+h40,asymptomatic,High Rot,HR,2,2024
+h41,asymptomatic,High Rot,HR,2,2024
+h42,asymptomatic,High Rot,HR,2,2024
+h43,asymptomatic,High Rot,HR,3,2024
+h44,asymptomatic,High Rot,HR,3,2024
+h45,asymptomatic,High Rot,HR,3,2024
+h46,asymptomatic,Stevens,STB1,1,2024
+h47,asymptomatic,Stevens,STB1,1,2024
+h48,asymptomatic,Stevens,STB1,1,2024
+h49,asymptomatic,Stevens,STB1,2,2024
+h50,asymptomatic,Stevens,STB1,2,2024
+h51,asymptomatic,Stevens,STB1,2,2024
+h52,asymptomatic,Stevens,STB1,3,2024
+h53,asymptomatic,Stevens,STB1,3,2024
+h54,asymptomatic,Stevens,STB1,3,2024
+h55,asymptomatic,Stevens,STB2,1,2024
+h56,asymptomatic,Stevens,STB2,1,2024
+h57,asymptomatic,Stevens,STB2,1,2024
+h58,asymptomatic,Stevens,STB2,2,2024
+h59,asymptomatic,Stevens,STB2,2,2024
+h60,asymptomatic,Stevens,STB2,2,2024
+h61,asymptomatic,Stevens,STB2,3,2024
+h62,asymptomatic,Stevens,STB2,3,2024
+h63,asymptomatic,Stevens,STB2,3,2024
+h64,asymptomatic,Stevens,STB3,1,2024
+h65,asymptomatic,Stevens,STB3,1,2024
+h66,asymptomatic,Stevens,STB3,1,2024
+h67,asymptomatic,Stevens,STB3,2,2024
+h68,asymptomatic,Stevens,STB3,2,2024
+h69,asymptomatic,Stevens,STB3,2,2024
+h70,asymptomatic,Stevens,STB3,3,2024
+h71,asymptomatic,Stevens,STB3,3,2024
+h72,asymptomatic,Stevens,STB3,3,2024
+r1,rotten,Stevens ,STB1,1,2024
+r2,rotten,Stevens ,STB1,1,2024
+r3,rotten,Stevens ,STB1,2,2024
+r4,rotten,Stevens ,STB1,2,2024
+r5,rotten,Stevens ,STB1,3,2024
+r6,rotten,Stevens ,STB1,3,2024
+r7,rotten,Stevens ,STB2,1,2024
+r8,rotten,Stevens ,STB2,1,2024
+r9,rotten,Stevens ,STB2,2,2024
+r10,rotten,Stevens ,STB2,2,2024
+r11,rotten,Stevens ,STB2,3,2024
+r12,rotten,Stevens ,STB2,3,2024
+r13,rotten,Stevens ,STB3,1,2024
+r14,rotten,Stevens ,STB3,1,2024
+r15,rotten,Stevens ,STB3,2,2024
+r16,rotten,Stevens ,STB3,2,2024
+r17,rotten,Stevens ,STB3,3,2024
+r18,rotten,Stevens ,STB3,3,2024
+r19,rotten,Organic ,Org,1,2024
+r20,rotten,Organic ,Org,1,2024
+r21,rotten,Organic ,Org,2,2024
+r22,rotten,Organic ,Org,2,2024
+r23,rotten,Organic ,Org,3,2024
+r24,rotten,Organic ,Org,3,2024
+r25,rotten,High Rot,HR,1,2024
+r26,rotten,High Rot,HR,1,2024
+r27,rotten,High Rot,HR,2,2024
+r28,rotten,High Rot,HR,2,2024
+r29,rotten,High Rot,HR,3,2024
+r30,rotten,High Rot,HR,3,2024
+r31,rotten,Mullica Queen,MQB1,1,2024
+r32,rotten,Mullica Queen,MQB1,1,2024
+r33,rotten,Mullica Queen,MQB1,2,2024
+r34,rotten,Mullica Queen,MQB1,2,2024
+r35,rotten,Mullica Queen,MQB1,3,2024
+r36,rotten,Mullica Queen,MQB1,3,2024
+r37,rotten,Mullica Queen,MQB2,1,2024
+r38,rotten,Mullica Queen,MQB2,1,2024
+r39,rotten,Mullica Queen,MQB2,2,2024
+r40,rotten,Mullica Queen,MQB2,2,2024
+r41,rotten,Mullica Queen,MQB2,3,2024
+r42,rotten,Mullica Queen,MQB2,3,2024
+r43,rotten,Mullica Queen,MQB3,1,2024
+r44,rotten,Mullica Queen,MQB3,1,2024
+r45,rotten,Mullica Queen,MQB3,2,2024
+r46,rotten,Mullica Queen,MQB3,2,2024
+r47,rotten,Mullica Queen,MQB3,3,2024
+r48,rotten,Mullica Queen,MQB3,3,2024
