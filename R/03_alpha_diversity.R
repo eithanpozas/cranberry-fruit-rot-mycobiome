@@ -68,3 +68,75 @@ p_obs <- ggplot(alpha_df2, aes(Treatment, Observed, fill = Treatment)) +
 
 ggsave(here::here("outputs","figures","alpha_observed_by_year.png"),
        p_obs, width = 8, height = 4, dpi = 300)
+
+# ===============================
+# Negative binomial mixed model
+# ===============================
+
+fit_nb <- glmer.nb(
+  Observed ~ Cultivar * Treatment +
+    (1 | Field) +
+    (1 | Field:Plot) +
+    (1 | Field:Plot:Treatment) +
+    (1 | Field:Plot:Treatment:Year),
+  data = alpha_df2,
+  control = glmerControl(
+    optimizer = "bobyqa",
+    optCtrl = list(maxfun = 10000)
+  )
+)
+
+# -------------------------------
+# Save model object
+# -------------------------------
+saveRDS(
+  fit_nb,
+  here::here("outputs", "models", "alpha_nb_model.rds")
+)
+
+# -------------------------------
+# ANOVA table
+# -------------------------------
+anova_nb <- car::Anova(fit_nb)
+
+readr::write_csv(
+  as.data.frame(anova_nb),
+  here::here("outputs", "tables", "alpha_nb_anova.csv")
+)
+
+# -------------------------------
+# Model summary (tidy)
+# -------------------------------
+tidy_nb <- broom.mixed::tidy(fit_nb, effects = "fixed")
+
+readr::write_csv(
+  tidy_nb,
+  here::here("outputs", "tables", "alpha_nb_fixed_effects.csv")
+)
+
+# -------------------------------
+# Diagnostics
+# -------------------------------
+sim_nb <- DHARMa::simulateResiduals(fit_nb, n = 1000)
+
+png(
+  here::here("outputs", "figures", "alpha_nb_residual_diagnostics.png"),
+  width = 2400, height = 2000, res = 300
+)
+plot(sim_nb)
+dev.off()
+
+# optional tests
+disp <- DHARMa::testDispersion(sim_nb)
+zi   <- DHARMa::testZeroInflation(sim_nb)
+out  <- DHARMa::testOutliers(sim_nb)
+
+readr::write_csv(
+  data.frame(
+    test = c("dispersion", "zero_inflation", "outliers"),
+    p_value = c(disp$p.value, zi$p.value, out$p.value)
+  ),
+  here::here("outputs", "tables", "alpha_nb_dharma_tests.csv")
+)
+
+message("Alpha diversity NB model: DONE")
