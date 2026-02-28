@@ -74,6 +74,8 @@ R/00_setup.R
 Eithan Pozas Rodríguez  
 Department of Plant Pathology  
 University of Wisconsin–Madison (2026)
+
+
 ---
 
 ## Citation
