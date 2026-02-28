@@ -71,10 +71,9 @@ R/00_setup.R
 
 ## Author
 
-Eithan Pozas-Rodríguez  
-Department of Plant Pathology
-University of Wisconsin–Madison
-2026
+Eithan Pozas Rodríguez  
+Department of Plant Pathology  
+University of Wisconsin–Madison (2026)
 ---
 
 ## Citation
