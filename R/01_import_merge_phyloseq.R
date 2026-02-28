@@ -21,7 +21,7 @@ load_one_year <- function(asv_path, meta_path, year_label) {
   raw  <- readr::read_csv(asv_path, show_col_types = FALSE)
   meta <- readr::read_csv(meta_path, show_col_types = FALSE)
   
-  # meta has SampleID column (per your preview)
+  # meta has SampleID column
   stopifnot("SampleID" %in% names(meta))
   meta <- meta %>% mutate(SampleID = as.character(SampleID))
   meta <- meta %>% tibble::column_to_rownames("SampleID")
@@ -35,11 +35,11 @@ load_one_year <- function(asv_path, meta_path, year_label) {
     stop("[", year_label, "] No ASV column found.")
   }
   
-  # taxonomy columns present in your files
+  # taxonomy columns
   tax_cols <- intersect(colnames(raw), c("Kingdom","Phylum","Class","Order","Family","Genus","Species"))
   if (length(tax_cols) < 1) stop("[", year_label, "] No taxonomy columns found.")
   
-  # sample columns = everything else besides ASV + taxonomy columns
+  # sample columns
   samp_cols <- setdiff(colnames(raw), c("ASV", tax_cols))
   if (length(samp_cols) < 1) stop("[", year_label, "] No sample count columns found.")
   
