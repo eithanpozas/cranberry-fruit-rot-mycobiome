@@ -54,14 +54,14 @@ load_one_year <- function(asv_path, meta_path, year_label) {
   otu_mat[is.na(otu_mat)] <- 0
   rownames(otu_mat) <- taxa_ids
   
-  # Align samples to metadata (before renaming)
+  # Align samples to metadata
   common <- intersect(colnames(otu_mat), rownames(meta))
   if (length(common) == 0) stop("[", year_label, "] No overlapping samples between counts and metadata.")
   
   otu_mat <- otu_mat[, common, drop = FALSE]
   meta    <- meta[common, , drop = FALSE]
   
-  # --- Prefix SAMPLE IDs by year to avoid collisions (good) ---
+  # --- Prefix SAMPLE IDs by year ---
   new_names <- paste0(year_label, "_", colnames(otu_mat))
   colnames(otu_mat) <- new_names
   rownames(meta)    <- new_names
@@ -201,3 +201,4 @@ phy_all <- merge_phyloseq(qc_2023$ps_qc, qc_2024$ps_qc)
 # Save canonical object for the repo
 saveRDS(phy_all, paths$rds$phyloseq_full)
 message("Saved: ", paths$rds$phyloseq_full)
+saveRDS(phy_all, here::here("data","processed","phyloseq_all_qc.rds"))
