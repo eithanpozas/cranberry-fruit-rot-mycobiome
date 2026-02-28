@@ -18,22 +18,22 @@ prop_topN <- function(vec, N = 5){
 # ---------- 1) Loader for one year ----------
 load_one_year <- function(asv_path, meta_path, year_label) {
   
-  raw  <- readr::read_csv(asv_path, show_col_types = FALSE)
+  raw  <- read.csv(asv_path, check.names = FALSE, stringsAsFactors = FALSE)
   meta <- readr::read_csv(meta_path, show_col_types = FALSE)
   
-  # meta has SampleID column
-  stopifnot("SampleID" %in% names(meta))
-  meta <- meta %>% mutate(SampleID = as.character(SampleID))
-  meta <- meta %>% tibble::column_to_rownames("SampleID")
+  # ---- SAFELY convert metadata to base data.frame with rownames ----
+  if (!("SampleID" %in% names(meta))) stop("[", year_label, "] metadata missing SampleID column.")
+  meta <- as.data.frame(meta)
+  meta$SampleID <- as.character(meta$SampleID)
+  if (anyDuplicated(meta$SampleID)) stop("[", year_label, "] duplicated SampleID in metadata.")
+  rownames(meta) <- meta$SampleID
+  meta$SampleID <- NULL
   
-  # --- Set TAXA IDs (PREFIX BY YEAR; ASVs NOT COMPARABLE ACROSS YEARS) ---
-  if ("ASV" %in% names(raw)) {
-    raw$ASV <- as.character(raw$ASV)
-    if (anyDuplicated(raw$ASV)) stop("[", year_label, "] Duplicated ASV IDs in ASV column.")
-    taxa_ids <- paste0(year_label, "_", raw$ASV)
-  } else {
-    stop("[", year_label, "] No ASV column found.")
-  }
+  # ---- TAXA IDs (prefix by year; ASVs not comparable across years) ----
+  if (!("ASV" %in% names(raw))) stop("[", year_label, "] No ASV column found in ASV table.")
+  raw$ASV <- as.character(raw$ASV)
+  if (anyDuplicated(raw$ASV)) stop("[", year_label, "] Duplicated ASV IDs in ASV column.")
+  taxa_ids <- paste0(year_label, "_", raw$ASV)
   
   # taxonomy columns
   tax_cols <- intersect(colnames(raw), c("Kingdom","Phylum","Class","Order","Family","Genus","Species"))
@@ -43,41 +43,46 @@ load_one_year <- function(asv_path, meta_path, year_label) {
   samp_cols <- setdiff(colnames(raw), c("ASV", tax_cols))
   if (length(samp_cols) < 1) stop("[", year_label, "] No sample count columns found.")
   
-  # taxonomy df
+  # ---- taxonomy df (base data.frame, rownames = taxa_ids) ----
   tax_df <- raw[, tax_cols, drop = FALSE]
+  tax_df <- as.data.frame(tax_df, stringsAsFactors = FALSE)
   for (nm in colnames(tax_df)) tax_df[[nm]] <- strip_pref(tax_df[[nm]])
   rownames(tax_df) <- taxa_ids
   
-  # counts matrix (taxa rows x sample columns)
+  # ---- counts matrix (rownames = taxa_ids) ----
   otu_mat <- as.matrix(raw[, samp_cols, drop = FALSE])
   suppressWarnings(storage.mode(otu_mat) <- "numeric")
   otu_mat[is.na(otu_mat)] <- 0
   rownames(otu_mat) <- taxa_ids
   
-  # Align samples to metadata
+  # ---- HARD sanity check before continuing ----
+  if (!identical(rownames(otu_mat), rownames(tax_df))) {
+    stop("[", year_label, "] OTU and TAX rownames do not match. ",
+         "OTU example: ", paste(head(rownames(otu_mat), 3), collapse = ", "), " | ",
+         "TAX example: ", paste(head(rownames(tax_df), 3), collapse = ", "))
+  }
+  
+  # ---- Align samples to metadata ----
   common <- intersect(colnames(otu_mat), rownames(meta))
   if (length(common) == 0) stop("[", year_label, "] No overlapping samples between counts and metadata.")
   
   otu_mat <- otu_mat[, common, drop = FALSE]
   meta    <- meta[common, , drop = FALSE]
   
-  # --- Prefix SAMPLE IDs by year ---
+  # ---- Prefix SAMPLE IDs by year ----
   new_names <- paste0(year_label, "_", colnames(otu_mat))
   colnames(otu_mat) <- new_names
   rownames(meta)    <- new_names
   
-  # ensure taxonomy rownames match
-  tax_df <- tax_df[rownames(otu_mat), , drop = FALSE]
-  
-  # Build phyloseq
-  ps <- phyloseq(
+  # ---- Build phyloseq (now guaranteed consistent) ----
+  ps <- phyloseq::phyloseq(
     phyloseq::otu_table(otu_mat, taxa_are_rows = TRUE),
     phyloseq::tax_table(as.matrix(tax_df)),
     phyloseq::sample_data(meta)
   )
   
-  # Tidy sample_data
-  sdf <- as(sample_data(ps), "data.frame")
+  # ---- Tidy sample_data (unchanged from your version) ----
+  sdf <- as(phyloseq::sample_data(ps), "data.frame")
   sdf$SampleID <- rownames(sdf)
   
   required_cols <- c("Field","Plot","Cultivar","Treatment")
@@ -86,7 +91,7 @@ load_one_year <- function(asv_path, meta_path, year_label) {
                                      paste(missing_cols, collapse = ", "))
   
   sdf <- sdf %>%
-    mutate(
+    dplyr::mutate(
       Field_chr    = stringr::str_trim(as.character(Field)),
       Cultivar_chr = stringr::str_squish(as.character(Cultivar)),
       Treatment    = factor(Treatment, levels = c("flower","fruit set","ripening","asymptomatic","rotten")),
@@ -103,7 +108,7 @@ load_one_year <- function(asv_path, meta_path, year_label) {
   }
   
   rownames(sdf) <- sdf$SampleID
-  sample_data(ps) <- sample_data(sdf)
+  phyloseq::sample_data(ps) <- phyloseq::sample_data(sdf)
   
   ps
 }
