@@ -1,6 +1,8 @@
 # R/03_alpha_diversity.R
 source(here::here("R","00_setup.R"))
-
+dir.create(here::here("outputs","models"),  recursive = TRUE, showWarnings = FALSE)
+dir.create(here::here("outputs","tables"),  recursive = TRUE, showWarnings = FALSE)
+dir.create(here::here("outputs","figures"), recursive = TRUE, showWarnings = FALSE)
 phy_use <- readRDS(here::here("data","processed","phyloseq_full.rds"))
 
 # ---------- Alpha ----------
