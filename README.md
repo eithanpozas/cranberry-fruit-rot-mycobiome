@@ -28,26 +28,33 @@ Intermediate phyloseq objects are stored as `.rds` files to avoid recomputation.
 
 To reproduce the full analysis, run the scripts in the following order from the project root:
 
-1. R/01_import_merge_phyloseq.R  
+## Software environment
+
+Analyses were performed in R (version ≥ 4.2).  
+Required packages are loaded in:
+
+source("R/00_setup.R")
+
+1. source("R/01_import_merge_phyloseq.R")  
    Imports count tables and metadata and generates the merged phyloseq object after quality control.
 
-2. R/02_qc_and_finalize_phyloseq.R  
+2. source("R/02_qc_and_finalize_phyloseq.R") 
    Applies final sample filtering, standardizes metadata, and creates the canonical analysis object:  
    data/processed/phyloseq_full.rds
 
-3. R/03_alpha_diversity.R  
+3. source("R/03_alpha_diversity.R") 
    Calculates alpha diversity metrics and produces the corresponding figures and tables.
 
-4. R/04_beta_diversity_permanova.R  
+4. source("R/04_beta_diversity_permanova.R")  
    Computes Bray–Curtis dissimilarities (Hellinger-transformed), generates PCoA ordinations, and performs PERMANOVA and dispersion tests.
 
-5. R/05_cfr_genera_prevalence.R  
+5. source("R/05_cfr_genera_prevalence.R") 
    Quantifies and visualizes the prevalence of cranberry fruit rot–associated genera across phenological stages.
 
-6. R/06_ancombc_asym_vs_rotten.R  
+6. source("R/06_ancombc_asymptomatic_vs_rotten.R")  
    Identifies differentially abundant taxa between asymptomatic and rotten fruit using ANCOM-BC2.
 
-7. R/07_pairwise_assoc_clr_spearman_stage_specific.R  
+7. source("R/07_pairwise_assoc_clr_spearman_stage_specific.R")  
    Infers stage-specific taxon–taxon associations using CLR transformation, Spearman correlation, and BH–FDR correction.
 
 All figures are written to:
@@ -58,14 +65,6 @@ All result tables are written to:
 
 outputs/tables/
 
----
-
-## Software environment
-
-Analyses were performed in R (version ≥ 4.2).  
-Required packages are loaded in:
-
-R/00_setup.R
 
 ---
 
