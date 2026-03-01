@@ -8,7 +8,7 @@
 cran_pkgs <- c(
   "here", "dplyr", "tidyr", "tibble", "stringr", "readr",
   "ggplot2", "patchwork", "pheatmap", "gridExtra", "scales",
-  "lme4", "lmerTest", "DHARMa", "Hmisc", "vegan"
+  "lme4", "lmerTest", "DHARMa", "Hmisc", "vegan", "broom.mixed"
 )
 
 bioc_pkgs <- c(
@@ -67,6 +67,7 @@ suppressPackageStartupMessages({
   library(lme4)
   library(lmerTest)
   library(DHARMa)
+  library(broom.mixed)
   
   # utilities
   library(Hmisc)
