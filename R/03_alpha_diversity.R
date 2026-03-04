@@ -116,6 +116,34 @@ readr::write_csv(
   here::here("outputs", "tables", "alpha_nb_fixed_effects.csv")
 )
 
+# ===============================
+# Estimated marginal means (EMMs)
+# ===============================
+library(emmeans)
+
+# Marginal means across Cultivar (and across random effects)
+emm_trt <- emmeans(fit_nb, ~ Treatment, type = "response")  # response scale for counts
+
+# Save EMMs
+emm_tbl <- as.data.frame(emm_trt)
+readr::write_csv(
+  emm_tbl,
+  here::here("outputs", "tables", "alpha_nb_emmeans_treatment.csv")
+)
+
+# Pairwise comparisons among stages (multiple-testing corrected)
+pairs_tbl <- as.data.frame(pairs(emm_trt, adjust = "tukey"))
+readr::write_csv(
+  pairs_tbl,
+  here::here("outputs", "tables", "alpha_nb_emmeans_treatment_pairs_tukey.csv")
+)
+
+# Compact letter display (grouping letters a/b/c)
+cld_tbl <- as.data.frame(multcomp::cld(emm_trt, adjust = "tukey", Letters = letters))
+readr::write_csv(
+  cld_tbl,
+  here::here("outputs", "tables", "alpha_nb_emmeans_treatment_cld.csv")
+)
 # -------------------------------
 # Diagnostics
 # -------------------------------
@@ -140,5 +168,6 @@ readr::write_csv(
   ),
   here::here("outputs", "tables", "alpha_nb_dharma_tests.csv")
 )
+
 
 message("Alpha diversity NB model: DONE")
