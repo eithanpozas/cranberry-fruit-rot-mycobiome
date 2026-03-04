@@ -38,7 +38,7 @@ source("R/00_setup.R")
 1. source("R/01_import_merge_phyloseq.R")  
    Imports count tables and metadata and generates the merged phyloseq object after quality control.
 
-2. source("R/02_qc_and_finalize_phyloseq.R") 
+2. source("R/02_qc_and_finalize_phyloseq.R")  
 
    Applies final sample filtering, standardizes metadata, and creates the canonical analysis object:  
    data/processed/phyloseq_full.rds
