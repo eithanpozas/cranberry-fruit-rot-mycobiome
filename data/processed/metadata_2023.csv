@@ -1,247 +1,247 @@
-SampleID,Treatment ,Cultivar,Field,Plot,Year
-f1,flower,Stevens,STB1,1,2023
-f2,flower,Stevens,STB1,1,2023
-f3,flower,Stevens,STB1,1,2023
-f4,flower,Stevens,STB1,2,2023
-f5,flower,Stevens,STB1,2,2023
-f6,flower,Stevens,STB1,2,2023
-f7,flower,Stevens,STB1,3,2023
-f8,flower,Stevens,STB1,3,2023
-f9,flower,Stevens,STB1,3,2023
-f10,flower,Stevens,STB2,1,2023
-f11,flower,Stevens,STB2,1,2023
-f12,flower,Stevens,STB2,1,2023
-f13,flower,Stevens,STB2,2,2023
-f14,flower,Stevens,STB2,2,2023
-f15,flower,Stevens,STB2,2,2023
-f16,flower,Stevens,STB2,3,2023
-f17,flower,Stevens,STB2,3,2023
-f18,flower,Stevens,STB2,3,2023
-f19,flower,Stevens,STB3,1,2023
-f20,flower,Stevens,STB3,1,2023
-f21,flower,Stevens,STB3,1,2023
-f22,flower,Stevens,STB3,2,2023
-f23,flower,Stevens,STB3,2,2023
-f24,flower,Stevens,STB3,2,2023
-f25,flower,Stevens,STB3,3,2023
-f26,flower,Stevens,STB3,3,2023
-f27,flower,Stevens,STB3,3,2023
-f28,flower,Mullica Queen,MQB1,1,2023
-f29,flower,Mullica Queen,MQB1,1,2023
-f30,flower,Mullica Queen,MQB1,1,2023
-f31,flower,Mullica Queen,MQB1,2,2023
-f32,flower,Mullica Queen,MQB1,2,2023
-f33,flower,Mullica Queen,MQB1,2,2023
-f34,flower,Mullica Queen,MQB1,3,2023
-f35,flower,Mullica Queen,MQB1,3,2023
-f36,flower,Mullica Queen,MQB1,3,2023
-f37,flower,Mullica Queen,MQB2,1,2023
-f38,flower,Mullica Queen,MQB2,1,2023
-f39,flower,Mullica Queen,MQB2,1,2023
-f40,flower,Mullica Queen,MQB2,2,2023
-f41,flower,Mullica Queen,MQB2,2,2023
-f42,flower,Mullica Queen,MQB2,2,2023
-f43,flower,Mullica Queen,MQB2,3,2023
-f44,flower,Mullica Queen,MQB2,3,2023
-f45,flower,Mullica Queen,MQB2,3,2023
-f46,flower,Mullica Queen,MQB3,1,2023
-f47,flower,Mullica Queen,MQB3,1,2023
-f48,flower,Mullica Queen,MQB3,1,2023
-f49,flower,Mullica Queen,MQB3,2,2023
-f50,flower,Mullica Queen,MQB3,2,2023
-f51,flower,Mullica Queen,MQB3,2,2023
-f52,flower,Mullica Queen,MQB3,3,2023
-f53,flower,Mullica Queen,MQB3,3,2023
-f54,flower,Mullica Queen,MQB3,3,2023
-p1,fruit set,Stevens,STB1,1,2023
-p2,fruit set,Stevens,STB1,1,2023
-p3,fruit set,Stevens,STB1,1,2023
-p4,fruit set,Stevens,STB1,2,2023
-p5,fruit set,Stevens,STB1,2,2023
-p6,fruit set,Stevens,STB1,2,2023
-p7,fruit set,Stevens,STB1,3,2023
-p8,fruit set,Stevens,STB1,3,2023
-p9,fruit set,Stevens,STB1,3,2023
-p10,fruit set,Stevens,STB2,1,2023
-p11,fruit set,Stevens,STB2,1,2023
-p12,fruit set,Stevens,STB2,1,2023
-p13,fruit set,Stevens,STB2,2,2023
-p14,fruit set,Stevens,STB2,2,2023
-p15,fruit set,Stevens,STB2,2,2023
-p16,fruit set,Stevens,STB2,3,2023
-p17,fruit set,Stevens,STB2,3,2023
-p18,fruit set,Stevens,STB2,3,2023
-p19,fruit set,Stevens,STB3,1,2023
-p20,fruit set,Stevens,STB3,1,2023
-p21,fruit set,Stevens,STB3,1,2023
-p22,fruit set,Stevens,STB3,2,2023
-p23,fruit set,Stevens,STB3,2,2023
-p24,fruit set,Stevens,STB3,2,2023
-p25,fruit set,Stevens,STB3,3,2023
-p26,fruit set,Stevens,STB3,3,2023
-p27,fruit set,Stevens,STB3,3,2023
-p28,fruit set,Mullica Queen,MQB1,1,2023
-p29,fruit set,Mullica Queen,MQB1,1,2023
-p30,fruit set,Mullica Queen,MQB1,1,2023
-p31,fruit set,Mullica Queen,MQB1,2,2023
-p32,fruit set,Mullica Queen,MQB1,2,2023
-p33,fruit set,Mullica Queen,MQB1,2,2023
-p34,fruit set,Mullica Queen,MQB1,3,2023
-p35,fruit set,Mullica Queen,MQB1,3,2023
-p36,fruit set,Mullica Queen,MQB1,3,2023
-p37,fruit set,Mullica Queen,MQB2,1,2023
-p38,fruit set,Mullica Queen,MQB2,1,2023
-p39,fruit set,Mullica Queen,MQB2,1,2023
-p40,fruit set,Mullica Queen,MQB2,2,2023
-p41,fruit set,Mullica Queen,MQB2,2,2023
-p42,fruit set,Mullica Queen,MQB2,2,2023
-p43,fruit set,Mullica Queen,MQB2,3,2023
-p44,fruit set,Mullica Queen,MQB2,3,2023
-p45,fruit set,Mullica Queen,MQB2,3,2023
-p46,fruit set,Mullica Queen,MQB3,1,2023
-p47,fruit set,Mullica Queen,MQB3,1,2023
-p48,fruit set,Mullica Queen,MQB3,1,2023
-p49,fruit set,Mullica Queen,MQB3,2,2023
-p50,fruit set,Mullica Queen,MQB3,2,2023
-p51,fruit set,Mullica Queen,MQB3,2,2023
-p52,fruit set,Mullica Queen,MQB3,3,2023
-p53,fruit set,Mullica Queen,MQB3,3,2023
-p54,fruit set,Mullica Queen,MQB3,3,2023
-b1,ripening,Mullica Queen,MQB1,1,2023
-b2,ripening,Mullica Queen,MQB1,1,2023
-b3,ripening,Mullica Queen,MQB1,1,2023
-b4,ripening,Mullica Queen,MQB1,2,2023
-b5,ripening,Mullica Queen,MQB1,2,2023
-b6,ripening,Mullica Queen,MQB1,2,2023
-b7,ripening,Mullica Queen,MQB1,3,2023
-b8,ripening,Mullica Queen,MQB1,3,2023
-b9,ripening,Mullica Queen,MQB1,3,2023
-b10,ripening,Mullica Queen,MQB2,1,2023
-b11,ripening,Mullica Queen,MQB2,1,2023
-b12,ripening,Mullica Queen,MQB2,1,2023
-b13,ripening,Mullica Queen,MQB2,2,2023
-b14,ripening,Mullica Queen,MQB2,2,2023
-b15,ripening,Mullica Queen,MQB2,2,2023
-b16,ripening,Mullica Queen,MQB2,3,2023
-b17,ripening,Mullica Queen,MQB2,3,2023
-b18,ripening,Mullica Queen,MQB2,3,2023
-b19,ripening,Mullica Queen,MQB3,1,2023
-b20,ripening,Mullica Queen,MQB3,1,2023
-b21,ripening,Mullica Queen,MQB3,1,2023
-b22,ripening,Mullica Queen,MQB3,2,2023
-b23,ripening,Mullica Queen,MQB3,2,2023
-b24,ripening,Mullica Queen,MQB3,2,2023
-b25,ripening,Mullica Queen,MQB3,3,2023
-b26,ripening,Mullica Queen,MQB3,3,2023
-b27,ripening,Mullica Queen,MQB3,3,2023
-b28,ripening,Stevens,STB1,1,2023
-b29,ripening,Stevens,STB1,1,2023
-b30,ripening,Stevens,STB1,1,2023
-b31,ripening,Stevens,STB1,2,2023
-b32,ripening,Stevens,STB1,2,2023
-b33,ripening,Stevens,STB1,2,2023
-b34,ripening,Stevens,STB1,3,2023
-b35,ripening,Stevens,STB1,3,2023
-b36,ripening,Stevens,STB1,3,2023
-b37,ripening,Stevens,STB2,1,2023
-b38,ripening,Stevens,STB2,1,2023
-b39,ripening,Stevens,STB2,1,2023
-b40,ripening,Stevens,STB2,2,2023
-b41,ripening,Stevens,STB2,2,2023
-b42,ripening,Stevens,STB2,2,2023
-b43,ripening,Stevens,STB2,3,2023
-b44,ripening,Stevens,STB2,3,2023
-b45,ripening,Stevens,STB2,3,2023
-b46,ripening,Stevens,STB3,1,2023
-b47,ripening,Stevens,STB3,1,2023
-b48,ripening,Stevens,STB3,1,2023
-b49,ripening,Stevens,STB3,2,2023
-b50,ripening,Stevens,STB3,2,2023
-b51,ripening,Stevens,STB3,2,2023
-b52,ripening,Stevens,STB3,3,2023
-b53,ripening,Stevens,STB3,3,2023
-b54,ripening,Stevens,STB3,3,2023
-h1,asymptomatic,Mullica Queen,MQB1,1,2023
-h2,asymptomatic,Mullica Queen,MQB1,1,2023
-h3,asymptomatic,Mullica Queen,MQB1,1,2023
-h4,asymptomatic,Mullica Queen,MQB1,2,2023
-h5,asymptomatic,Mullica Queen,MQB1,2,2023
-h6,asymptomatic,Mullica Queen,MQB1,2,2023
-h7,asymptomatic,Mullica Queen,MQB1,3,2023
-h8,asymptomatic,Mullica Queen,MQB1,3,2023
-h9,asymptomatic,Mullica Queen,MQB1,3,2023
-h10,asymptomatic,Mullica Queen,MQB2,1,2023
-h11,asymptomatic,Mullica Queen,MQB2,1,2023
-h12,asymptomatic,Mullica Queen,MQB2,1,2023
-h13,asymptomatic,Mullica Queen,MQB2,2,2023
-h14,asymptomatic,Mullica Queen,MQB2,2,2023
-h15,asymptomatic,Mullica Queen,MQB2,2,2023
-h16,asymptomatic,Mullica Queen,MQB2,3,2023
-h17,asymptomatic,Mullica Queen,MQB2,3,2023
-h18,asymptomatic,Mullica Queen,MQB2,3,2023
-h19,asymptomatic,Mullica Queen,MQB3,1,2023
-h20,asymptomatic,Mullica Queen,MQB3,1,2023
-h21,asymptomatic,Mullica Queen,MQB3,1,2023
-h22,asymptomatic,Mullica Queen,MQB3,2,2023
-h23,asymptomatic,Mullica Queen,MQB3,2,2023
-h24,asymptomatic,Mullica Queen,MQB3,2,2023
-h25,asymptomatic,Mullica Queen,MQB3,3,2023
-h26,asymptomatic,Mullica Queen,MQB3,3,2023
-h27,asymptomatic,Mullica Queen,MQB3,3,2023
-h28,asymptomatic,Stevens,STB1,1,2023
-h29,asymptomatic,Stevens,STB1,1,2023
-h30,asymptomatic,Stevens,STB1,1,2023
-h31,asymptomatic,Stevens,STB1,2,2023
-h32,asymptomatic,Stevens,STB1,2,2023
-h33,asymptomatic,Stevens,STB1,2,2023
-h34,asymptomatic,Stevens,STB1,3,2023
-h35,asymptomatic,Stevens,STB1,3,2023
-h36,asymptomatic,Stevens,STB1,3,2023
-h37,asymptomatic,Stevens,STB2,1,2023
-h38,asymptomatic,Stevens,STB2,1,2023
-h39,asymptomatic,Stevens,STB2,1,2023
-h40,asymptomatic,Stevens,STB2,2,2023
-h41,asymptomatic,Stevens,STB2,2,2023
-h42,asymptomatic,Stevens,STB2,2,2023
-h43,asymptomatic,Stevens,STB2,3,2023
-h44,asymptomatic,Stevens,STB2,3,2023
-h45,asymptomatic,Stevens,STB2,3,2023
-h46,asymptomatic,Stevens,STB3,1,2023
-h47,asymptomatic,Stevens,STB3,1,2023
-h48,asymptomatic,Stevens,STB3,1,2023
-h49,asymptomatic,Stevens,STB3,2,2023
-h50,asymptomatic,Stevens,STB3,2,2023
-h51,asymptomatic,Stevens,STB3,2,2023
-h52,asymptomatic,Stevens,STB3,3,2023
-h53,asymptomatic,Stevens,STB3,3,2023
-h54,asymptomatic,Stevens,STB3,3,2023
-r1,rotten,Mullica Queen,MQB1,1,2023
-r2,rotten,Mullica Queen,MQB1,1,2023
-r3,rotten,Mullica Queen,MQB1,2,2023
-r4,rotten,Mullica Queen,MQB1,2,2023
-r5,rotten,Mullica Queen,MQB1,3,2023
-r6,rotten,Mullica Queen,MQB2,1,2023
-r7,rotten,Mullica Queen,MQB2,1,2023
-r8,rotten,Mullica Queen,MQB2,2,2023
-r9,rotten,Mullica Queen,MQB2,2,2023
-r10,rotten,Mullica Queen,MQB2,3,2023
-r11,rotten,Mullica Queen,MQB3,1,2023
-r12,rotten,Mullica Queen,MQB3,1,2023
-r13,rotten,Mullica Queen,MQB3,2,2023
-r14,rotten,Mullica Queen,MQB3,2,2023
-r15,rotten,Mullica Queen,MQB3,3,2023
-r16,rotten,Stevens,STB1,1,2023
-r17,rotten,Stevens,STB1,1,2023
-r18,rotten,Stevens,STB1,2,2023
-r19,rotten,Stevens,STB1,2,2023
-r20,rotten,Stevens,STB1,3,2023
-r21,rotten,Stevens,STB2,1,2023
-r22,rotten,Stevens,STB2,1,2023
-r23,rotten,Stevens,STB2,2,2023
-r24,rotten,Stevens,STB2,2,2023
-r25,rotten,Stevens,STB2,3,2023
-r26,rotten,Stevens,STB3,1,2023
-r27,rotten,Stevens,STB3,1,2023
-r28,rotten,Stevens,STB3,2,2023
-r29,rotten,Stevens,STB3,2,2023
-r30,rotten,Stevens,STB3,3,2023
+SampleID,Treatment ,Cultivar,Field,Plot,Year,sample_name
+f1,flower,Stevens,STB1,1,2023,CFR_2023_ST_F_A_ST1_1
+f2,flower,Stevens,STB1,1,2023,CFR_2023_ST_F_A_ST1_2
+f3,flower,Stevens,STB1,1,2023,CFR_2023_ST_F_A_ST1_3
+f4,flower,Stevens,STB1,2,2023,CFR_2023_ST_F_C_ST1_1
+f5,flower,Stevens,STB1,2,2023,CFR_2023_ST_F_C_ST1_2
+f6,flower,Stevens,STB1,2,2023,CFR_2023_ST_F_C_ST1_3
+f7,flower,Stevens,STB1,3,2023,CFR_2023_ST_F_E_ST1_1
+f8,flower,Stevens,STB1,3,2023,CFR_2023_ST_F_E_ST1_2
+f9,flower,Stevens,STB1,3,2023,CFR_2023_ST_F_E_ST1_3
+f10,flower,Stevens,STB2,1,2023,CFR_2023_ST_F_A_ST2_1
+f11,flower,Stevens,STB2,1,2023,CFR_2023_ST_F_A_ST2_2
+f12,flower,Stevens,STB2,1,2023,CFR_2023_ST_F_A_ST2_3
+f13,flower,Stevens,STB2,2,2023,CFR_2023_ST_F_C_ST2_1
+f14,flower,Stevens,STB2,2,2023,CFR_2023_ST_F_C_ST2_2
+f15,flower,Stevens,STB2,2,2023,CFR_2023_ST_F_C_ST2_3
+f16,flower,Stevens,STB2,3,2023,CFR_2023_ST_F_D_ST2_1
+f17,flower,Stevens,STB2,3,2023,CFR_2023_ST_F_D_ST2_2
+f18,flower,Stevens,STB2,3,2023,CFR_2023_ST_F_D_ST2_3
+f19,flower,Stevens,STB3,1,2023,CFR_2023_ST_F_A_ST3_1
+f20,flower,Stevens,STB3,1,2023,CFR_2023_ST_F_A_ST3_2
+f21,flower,Stevens,STB3,1,2023,CFR_2023_ST_F_A_ST3_3
+f22,flower,Stevens,STB3,2,2023,CFR_2023_ST_F_D_ST3_1
+f23,flower,Stevens,STB3,2,2023,CFR_2023_ST_F_D_ST3_2
+f24,flower,Stevens,STB3,2,2023,CFR_2023_ST_F_D_ST3_3
+f25,flower,Stevens,STB3,3,2023,CFR_2023_ST_F_E_ST3_1
+f26,flower,Stevens,STB3,3,2023,CFR_2023_ST_F_E_ST3_2
+f27,flower,Stevens,STB3,3,2023,CFR_2023_ST_F_E_ST3_3
+f28,flower,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_F_B_MQ1_1
+f29,flower,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_F_B_MQ1_2
+f30,flower,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_F_B_MQ1_3
+f31,flower,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_F_D_MQ1_1
+f32,flower,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_F_D_MQ1_2
+f33,flower,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_F_D_MQ1_3
+f34,flower,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_F_E_MQ1_1
+f35,flower,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_F_E_MQ1_2
+f36,flower,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_F_E_MQ1_3
+f37,flower,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_F_B_MQ2_1
+f38,flower,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_F_B_MQ2_2
+f39,flower,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_F_B_MQ2_3
+f40,flower,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_F_C_MQ2_1
+f41,flower,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_F_C_MQ2_2
+f42,flower,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_F_C_MQ2_3
+f43,flower,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_F_E_MQ2_1
+f44,flower,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_F_E_MQ2_2
+f45,flower,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_F_E_MQ2_3
+f46,flower,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_F_A_MQ3_1
+f47,flower,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_F_A_MQ3_2
+f48,flower,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_F_A_MQ3_3
+f49,flower,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_F_B_MQ3_1
+f50,flower,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_F_B_MQ3_2
+f51,flower,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_F_B_MQ3_3
+f52,flower,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_F_C_MQ3_1
+f53,flower,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_F_C_MQ3_2
+f54,flower,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_F_C_MQ3_3
+p1,fruit set,Stevens,STB1,1,2023,CFR_2023_ST_P_B_ST1_1
+p2,fruit set,Stevens,STB1,1,2023,CFR_2023_ST_P_B_ST1_2
+p3,fruit set,Stevens,STB1,1,2023,CFR_2023_ST_P_B_ST1_3
+p4,fruit set,Stevens,STB1,2,2023,CFR_2023_ST_P_C_ST1_1
+p5,fruit set,Stevens,STB1,2,2023,CFR_2023_ST_P_C_ST1_2
+p6,fruit set,Stevens,STB1,2,2023,CFR_2023_ST_P_C_ST1_3
+p7,fruit set,Stevens,STB1,3,2023,CFR_2023_ST_P_D_ST1_1
+p8,fruit set,Stevens,STB1,3,2023,CFR_2023_ST_P_D_ST1_2
+p9,fruit set,Stevens,STB1,3,2023,CFR_2023_ST_P_D_ST1_3
+p10,fruit set,Stevens,STB2,1,2023,CFR_2023_ST_P_A_ST2_1
+p11,fruit set,Stevens,STB2,1,2023,CFR_2023_ST_P_A_ST2_2
+p12,fruit set,Stevens,STB2,1,2023,CFR_2023_ST_P_A_ST2_3
+p13,fruit set,Stevens,STB2,2,2023,CFR_2023_ST_P_B_ST2_1
+p14,fruit set,Stevens,STB2,2,2023,CFR_2023_ST_P_B_ST2_2
+p15,fruit set,Stevens,STB2,2,2023,CFR_2023_ST_P_B_ST2_3
+p16,fruit set,Stevens,STB2,3,2023,CFR_2023_ST_P_D_ST2_1
+p17,fruit set,Stevens,STB2,3,2023,CFR_2023_ST_P_D_ST2_2
+p18,fruit set,Stevens,STB2,3,2023,CFR_2023_ST_P_D_ST2_3
+p19,fruit set,Stevens,STB3,1,2023,CFR_2023_ST_P_A_ST3_1
+p20,fruit set,Stevens,STB3,1,2023,CFR_2023_ST_P_A_ST3_2
+p21,fruit set,Stevens,STB3,1,2023,CFR_2023_ST_P_A_ST3_3
+p22,fruit set,Stevens,STB3,2,2023,CFR_2023_ST_P_B_ST3_1
+p23,fruit set,Stevens,STB3,2,2023,CFR_2023_ST_P_B_ST3_2
+p24,fruit set,Stevens,STB3,2,2023,CFR_2023_ST_P_B_ST3_3
+p25,fruit set,Stevens,STB3,3,2023,CFR_2023_ST_P_D_ST3_1
+p26,fruit set,Stevens,STB3,3,2023,CFR_2023_ST_P_D_ST3_2
+p27,fruit set,Stevens,STB3,3,2023,CFR_2023_ST_P_D_ST3_3
+p28,fruit set,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_P_B_MQ1_1
+p29,fruit set,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_P_B_MQ1_2
+p30,fruit set,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_P_B_MQ1_3
+p31,fruit set,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_P_C_MQ1_1
+p32,fruit set,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_P_C_MQ1_2
+p33,fruit set,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_P_C_MQ1_3
+p34,fruit set,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_P_D_MQ1_1
+p35,fruit set,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_P_D_MQ1_2
+p36,fruit set,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_P_D_MQ1_3
+p37,fruit set,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_P_A_MQ2_1
+p38,fruit set,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_P_A_MQ2_2
+p39,fruit set,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_P_A_MQ2_3
+p40,fruit set,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_P_B_MQ2_1
+p41,fruit set,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_P_B_MQ2_2
+p42,fruit set,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_P_B_MQ2_3
+p43,fruit set,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_P_C_MQ2_1
+p44,fruit set,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_P_C_MQ2_2
+p45,fruit set,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_P_C_MQ2_3
+p46,fruit set,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_P_A_MQ3_1
+p47,fruit set,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_P_A_MQ3_2
+p48,fruit set,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_P_A_MQ3_3
+p49,fruit set,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_P_C_MQ3_1
+p50,fruit set,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_P_C_MQ3_2
+p51,fruit set,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_P_C_MQ3_3
+p52,fruit set,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_P_D_MQ3_1
+p53,fruit set,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_P_D_MQ3_2
+p54,fruit set,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_P_D_MQ3_3
+b1,ripening,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_B_A_MQ1_1
+b2,ripening,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_B_A_MQ1_2
+b3,ripening,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_B_A_MQ1_3
+b4,ripening,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_B_B_MQ1_1
+b5,ripening,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_B_B_MQ1_2
+b6,ripening,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_B_B_MQ1_3
+b7,ripening,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_B_E_MQ1_1
+b8,ripening,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_B_E_MQ1_2
+b9,ripening,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_B_E_MQ1_3
+b10,ripening,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_B_A_MQ2_1
+b11,ripening,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_B_A_MQ2_2
+b12,ripening,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_B_A_MQ2_3
+b13,ripening,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_B_B_MQ2_1
+b14,ripening,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_B_B_MQ2_2
+b15,ripening,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_B_B_MQ2_3
+b16,ripening,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_B_C_MQ2_1
+b17,ripening,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_B_C_MQ2_2
+b18,ripening,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_B_C_MQ2_3
+b19,ripening,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_B_B_MQ3_1
+b20,ripening,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_B_B_MQ3_2
+b21,ripening,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_B_B_MQ3_3
+b22,ripening,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_B_C_MQ3_1
+b23,ripening,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_B_C_MQ3_2
+b24,ripening,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_B_C_MQ3_3
+b25,ripening,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_B_D_MQ3_1
+b26,ripening,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_B_D_MQ3_2
+b27,ripening,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_B_D_MQ3_3
+b28,ripening,Stevens,STB1,1,2023,CFR_2023_ST_B_A_ST1_1
+b29,ripening,Stevens,STB1,1,2023,CFR_2023_ST_B_A_ST1_2
+b30,ripening,Stevens,STB1,1,2023,CFR_2023_ST_B_A_ST1_3
+b31,ripening,Stevens,STB1,2,2023,CFR_2023_ST_B_B_ST1_1
+b32,ripening,Stevens,STB1,2,2023,CFR_2023_ST_B_B_ST1_2
+b33,ripening,Stevens,STB1,2,2023,CFR_2023_ST_B_B_ST1_3
+b34,ripening,Stevens,STB1,3,2023,CFR_2023_ST_B_D_ST1_1
+b35,ripening,Stevens,STB1,3,2023,CFR_2023_ST_B_D_ST1_2
+b36,ripening,Stevens,STB1,3,2023,CFR_2023_ST_B_D_ST1_3
+b37,ripening,Stevens,STB2,1,2023,CFR_2023_ST_B_A_ST2_1
+b38,ripening,Stevens,STB2,1,2023,CFR_2023_ST_B_A_ST2_2
+b39,ripening,Stevens,STB2,1,2023,CFR_2023_ST_B_A_ST2_3
+b40,ripening,Stevens,STB2,2,2023,CFR_2023_ST_B_B_ST2_1
+b41,ripening,Stevens,STB2,2,2023,CFR_2023_ST_B_B_ST2_2
+b42,ripening,Stevens,STB2,2,2023,CFR_2023_ST_B_B_ST2_3
+b43,ripening,Stevens,STB2,3,2023,CFR_2023_ST_B_C_ST2_1
+b44,ripening,Stevens,STB2,3,2023,CFR_2023_ST_B_C_ST2_2
+b45,ripening,Stevens,STB2,3,2023,CFR_2023_ST_B_C_ST2_3
+b46,ripening,Stevens,STB3,1,2023,CFR_2023_ST_B_A_ST3_1
+b47,ripening,Stevens,STB3,1,2023,CFR_2023_ST_B_A_ST3_2
+b48,ripening,Stevens,STB3,1,2023,CFR_2023_ST_B_A_ST3_3
+b49,ripening,Stevens,STB3,2,2023,CFR_2023_ST_B_B_ST3_1
+b50,ripening,Stevens,STB3,2,2023,CFR_2023_ST_B_B_ST3_2
+b51,ripening,Stevens,STB3,2,2023,CFR_2023_ST_B_B_ST3_3
+b52,ripening,Stevens,STB3,3,2023,CFR_2023_ST_B_C_ST3_1
+b53,ripening,Stevens,STB3,3,2023,CFR_2023_ST_B_C_ST3_2
+b54,ripening,Stevens,STB3,3,2023,CFR_2023_ST_B_C_ST3_3
+h1,asymptomatic,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_H_C_MQ1_1
+h2,asymptomatic,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_H_C_MQ1_2
+h3,asymptomatic,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_H_C_MQ1_3
+h4,asymptomatic,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_H_D_MQ1_1
+h5,asymptomatic,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_H_D_MQ1_2
+h6,asymptomatic,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_H_D_MQ1_3
+h7,asymptomatic,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_H_E_MQ1_1
+h8,asymptomatic,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_H_E_MQ1_2
+h9,asymptomatic,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_H_E_MQ1_3
+h10,asymptomatic,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_H_A_MQ2_1
+h11,asymptomatic,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_H_A_MQ2_2
+h12,asymptomatic,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_H_A_MQ2_3
+h13,asymptomatic,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_H_D_MQ2_1
+h14,asymptomatic,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_H_D_MQ2_2
+h15,asymptomatic,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_H_D_MQ2_3
+h16,asymptomatic,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_H_E_MQ2_1
+h17,asymptomatic,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_H_E_MQ2_2
+h18,asymptomatic,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_H_E_MQ2_3
+h19,asymptomatic,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_H_B_MQ3_1
+h20,asymptomatic,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_H_B_MQ3_2
+h21,asymptomatic,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_H_B_MQ3_3
+h22,asymptomatic,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_H_D_MQ3_1
+h23,asymptomatic,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_H_D_MQ3_2
+h24,asymptomatic,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_H_D_MQ3_3
+h25,asymptomatic,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_H_E_MQ3_1
+h26,asymptomatic,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_H_E_MQ3_2
+h27,asymptomatic,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_H_E_MQ3_3
+h28,asymptomatic,Stevens,STB1,1,2023,CFR_2023_ST_H_B_ST1_1
+h29,asymptomatic,Stevens,STB1,1,2023,CFR_2023_ST_H_B_ST1_2
+h30,asymptomatic,Stevens,STB1,1,2023,CFR_2023_ST_H_B_ST1_3
+h31,asymptomatic,Stevens,STB1,2,2023,CFR_2023_ST_H_D_ST1_1
+h32,asymptomatic,Stevens,STB1,2,2023,CFR_2023_ST_H_D_ST1_2
+h33,asymptomatic,Stevens,STB1,2,2023,CFR_2023_ST_H_D_ST1_3
+h34,asymptomatic,Stevens,STB1,3,2023,CFR_2023_ST_H_E_ST1_1
+h35,asymptomatic,Stevens,STB1,3,2023,CFR_2023_ST_H_E_ST1_2
+h36,asymptomatic,Stevens,STB1,3,2023,CFR_2023_ST_H_E_ST1_3
+h37,asymptomatic,Stevens,STB2,1,2023,CFR_2023_ST_H_A_ST2_1
+h38,asymptomatic,Stevens,STB2,1,2023,CFR_2023_ST_H_A_ST2_2
+h39,asymptomatic,Stevens,STB2,1,2023,CFR_2023_ST_H_A_ST2_3
+h40,asymptomatic,Stevens,STB2,2,2023,CFR_2023_ST_H_B_ST2_1
+h41,asymptomatic,Stevens,STB2,2,2023,CFR_2023_ST_H_B_ST2_2
+h42,asymptomatic,Stevens,STB2,2,2023,CFR_2023_ST_H_B_ST2_3
+h43,asymptomatic,Stevens,STB2,3,2023,CFR_2023_ST_H_C_ST2_1
+h44,asymptomatic,Stevens,STB2,3,2023,CFR_2023_ST_H_C_ST2_2
+h45,asymptomatic,Stevens,STB2,3,2023,CFR_2023_ST_H_C_ST2_3
+h46,asymptomatic,Stevens,STB3,1,2023,CFR_2023_ST_H_A_ST3_1
+h47,asymptomatic,Stevens,STB3,1,2023,CFR_2023_ST_H_A_ST3_2
+h48,asymptomatic,Stevens,STB3,1,2023,CFR_2023_ST_H_A_ST3_3
+h49,asymptomatic,Stevens,STB3,2,2023,CFR_2023_ST_H_B_ST3_1
+h50,asymptomatic,Stevens,STB3,2,2023,CFR_2023_ST_H_B_ST3_2
+h51,asymptomatic,Stevens,STB3,2,2023,CFR_2023_ST_H_B_ST3_3
+h52,asymptomatic,Stevens,STB3,3,2023,CFR_2023_ST_H_C_ST3_1
+h53,asymptomatic,Stevens,STB3,3,2023,CFR_2023_ST_H_C_ST3_2
+h54,asymptomatic,Stevens,STB3,3,2023,CFR_2023_ST_H_C_ST3_3
+r1,rotten,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_R_A_MQ1_1
+r2,rotten,Mullica Queen,MQB1,1,2023,CFR_2023_MQ_R_B_MQ1_2
+r3,rotten,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_R_C_MQ1_3
+r4,rotten,Mullica Queen,MQB1,2,2023,CFR_2023_MQ_R_D_MQ1_4
+r5,rotten,Mullica Queen,MQB1,3,2023,CFR_2023_MQ_R_E_MQ1_5
+r6,rotten,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_R_A_MQ2_1
+r7,rotten,Mullica Queen,MQB2,1,2023,CFR_2023_MQ_R_B_MQ2_2
+r8,rotten,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_R_C_MQ2_3
+r9,rotten,Mullica Queen,MQB2,2,2023,CFR_2023_MQ_R_D_MQ2_4
+r10,rotten,Mullica Queen,MQB2,3,2023,CFR_2023_MQ_R_E_MQ2_5
+r11,rotten,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_R_A_MQ3_1
+r12,rotten,Mullica Queen,MQB3,1,2023,CFR_2023_MQ_R_B_MQ3_2
+r13,rotten,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_R_C_MQ3_3
+r14,rotten,Mullica Queen,MQB3,2,2023,CFR_2023_MQ_R_D_MQ3_4
+r15,rotten,Mullica Queen,MQB3,3,2023,CFR_2023_MQ_R_E_MQ3_5
+r16,rotten,Stevens,STB1,1,2023,CFR_2023_ST_R_A_ST1_1
+r17,rotten,Stevens,STB1,1,2023,CFR_2023_ST_R_B_ST1_2
+r18,rotten,Stevens,STB1,2,2023,CFR_2023_ST_R_C_ST1_3
+r19,rotten,Stevens,STB1,2,2023,CFR_2023_ST_R_D_ST1_4
+r20,rotten,Stevens,STB1,3,2023,CFR_2023_ST_R_E_ST1_5
+r21,rotten,Stevens,STB2,1,2023,CFR_2023_ST_R_A_ST2_1
+r22,rotten,Stevens,STB2,1,2023,CFR_2023_ST_R_B_ST2_2
+r23,rotten,Stevens,STB2,2,2023,CFR_2023_ST_R_C_ST2_3
+r24,rotten,Stevens,STB2,2,2023,CFR_2023_ST_R_D_ST2_4
+r25,rotten,Stevens,STB2,3,2023,CFR_2023_ST_R_E_ST2_5
+r26,rotten,Stevens,STB3,1,2023,CFR_2023_ST_R_A_ST3_1
+r27,rotten,Stevens,STB3,1,2023,CFR_2023_ST_R_B_ST3_2
+r28,rotten,Stevens,STB3,2,2023,CFR_2023_ST_R_C_ST3_3
+r29,rotten,Stevens,STB3,2,2023,CFR_2023_ST_R_D_ST3_4
+r30,rotten,Stevens,STB3,3,2023,CFR_2023_ST_R_E_ST3_5
