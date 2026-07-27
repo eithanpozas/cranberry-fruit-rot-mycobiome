@@ -81,4 +81,4 @@ University of Wisconsin–Madison
 
 If you use this repository, please cite:
 
-Pozas-Rodríguez et al. 2026. Host phenology drives directional assembly of the fruit mycobiome and precedes disease-associated community dominance in cranberry. XXXXXX
+Pozas-Rodriguez et al., 2026. Host phenology drives directional assembly of the fruit endophytic mycobiome and precedes disease-associated community dominance in cranberry. Environmental Microbiome. https://doi.org/10.1186/s40793-026-00942-3
