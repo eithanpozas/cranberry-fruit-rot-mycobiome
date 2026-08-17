@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated publication."
+type: software
+title: "cranberry-fruit-rot-mycobiome"
+authors:
+  - family-names: "Pozas-Rodriguez"
+    given-names: "Eithan A."
+    orcid: "https://orcid.org/0009-0000-2133-872X"
+  - family-names: "Rodriguez Bonilla"
+    given-names: "Fabian"
+  - family-names: "Holland"
+    given-names: "Leslie A."
+repository-code: "https://github.com/eithanpozas/cranberry-fruit-rot-mycobiome"
+preferred-citation:
+  type: article
+  title: "Host phenology drives directional assembly of the fruit endophytic mycobiome and precedes disease-associated community dominance in cranberry"
+  authors:
+    - family-names: "Pozas-Rodriguez"
+      given-names: "Eithan A."
+      orcid: "https://orcid.org/0009-0000-2133-872X"
+    - family-names: "Rodriguez Bonilla"
+      given-names: "Fabian"
+    - family-names: "Holland"
+      given-names: "Leslie A."
+  journal: "Environmental Microbiome"
+  year: 2026
+  doi: "10.1186/s40793-026-00942-3"
+  url: "https://doi.org/10.1186/s40793-026-00942-3"
